@@ -1,0 +1,6 @@
+{
+  "name": "Controle de Custos Domésticos",
+  "description": "Planilha e painel interativo para gerenciamento de custos domésticos, categorização de gastos mensais e gráficos automáticos de consumo.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
